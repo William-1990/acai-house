@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conheça a Açaí House Tramandaí. Confira nossa seleção de açaí e faça seu pedido!">
+    <title>Açaí House | Tramandaí</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container nav">
+            <a href="#" class="logo">
+                <span class="logo-icon">A</span>
+                <span>AÇAÍ <strong>HOUSE</strong></span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+                ☰
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#cardapio">Cardápio</a>
+                <a href="#contato">Contato</a>
+                <a href="#cardapio" class="nav-button">Peça agora ↗</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero" id="inicio">
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-content">
+                <span class="eyebrow">SEU MOMENTO MAIS REFRESCANTE</span>
+
+                <h1>
+                    Seu dia merece<br>
+                    um <span>acaí especial.</span>
+                </h1>
+
+                <p>
+                    Uma experiência deliciosa para refrescar seus dias.
+                    Escolha sua combinação favorita e aproveite!
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#cardapio" class="btn btn-primary">Ver cardápio ↗</a>
+                    <a href="#sobre" class="btn btn-outline">Conheça a loja</a>
+                </div>
+
+                <div class="hero-note">
+                    <span>●</span> Açaí, sabor e momentos especiais.
+                </div>
+            </div>
+
+            <div class="hero-decoration">AÇAÍ HOUSE</div>
+        </section>
+
+        <section class="highlights">
+            <div class="container highlight-grid">
+                <div class="highlight-item">
+                    <span class="highlight-icon">🍇</span>
+                    <div>
+                        <h3>Sabor especial</h3>
+                        <p>Combinações deliciosas</p>
+                    </div>
+                </div>
+
+                <div class="highlight-item">
+                    <span class="highlight-icon">🍓</span>
+                    <div>
+                        <h3>Monte do seu jeito</h3>
+                        <p>Escolha seus acompanhamentos</p>
+                    </div>
+                </div>
+
+                <div class="highlight-item">
+                    <span class="highlight-icon">💜</span>
+                    <div>
+                        <h3>Feito para você</h3>
+                        <p>Seu momento de felicidade</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about section" id="sobre">
+            <div class="container about-grid">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1590301157890-4810ed352733?auto=format&fit=crop&w=1000&q=85"
+                        alt="Tigela de açaí com frutas">
+                    <div class="image-label">UMA EXPERIÊNCIA DELICIOSA</div>
+                </div>
+
+                <div class="about-content">
+                    <span class="eyebrow purple">SOBRE A AÇAÍ HOUSE</span>
+                    <h2>Mais que açaí.<br><span>Um momento especial.</span></h2>
+
+                    <p>
+                        A proposta da Açaí House é transformar cada pedido
+                        em um momento delicioso. Aqui você encontra opções
+                        para aproveitar, compartilhar e se refrescar.
+                    </p>
+
+                    <p>
+                        Escolha sua combinação favorita e descubra seu novo
+                        jeito preferido de aproveitar o açaí.
+                    </p>
+
+                    <a href="#cardapio" class="text-link">Explore nosso cardápio ↗</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="menu-section section" id="cardapio">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow purple">ESCOLHA SEU FAVORITO</span>
+                    <h2>Nosso <span>cardápio</span></h2>
+                    <p>Confira algumas opções demonstrativas da nossa vitrine.</p>
+                </div>
+
+                <div class="filters">
+                    <button class="filter active" data-filter="todos">Todos</button>
+                    <button class="filter" data-filter="tradicional">Tradicionais</button>
+                    <button class="filter" data-filter="frutas">Com frutas</button>
+                    <button class="filter" data-filter="especiais">Especiais</button>
+                </div>
+
+                <div class="products-grid">
+
+                    <article class="product-card" data-category="tradicional">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1590301157890-4810ed352733?auto=format&fit=crop&w=700&q=85"
+                                alt="Açaí tradicional">
+                            <span class="product-tag">CLÁSSICO</span>
+                        </div>
+                        <div class="product-info">
+                            <h3>Açaí Tradicional</h3>
+                            <p>Açaí cremoso com acompanhamentos à escolha.</p>
+                            <div class="product-bottom">
+                                <strong>R$ 15,00</strong>
+                                <button class="order-button" data-product="Açaí Tradicional">+</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="frutas">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?auto=format&fit=crop&w=700&q=85"
+                                alt="Açaí com frutas">
+                            <span class="product-tag">REFRESCANTE</span>
+                        </div>
+                        <div class="product-info">
+                            <h3>Açaí com Frutas</h3>
+                            <p>Uma combinação de açaí com frutas fresquinhas.</p>
+                            <div class="product-bottom">
+                                <strong>R$ 20,00</strong>
+                                <button class="order-button" data-product="Açaí com Frutas">+</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="especiais">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?auto=format&fit=crop&w=700&q=85"
+                                alt="Açaí especial">
+                            <span class="product-tag">ESPECIAL</span>
+                        </div>
+                        <div class="product-info">
+                            <h3>Açaí Especial</h3>
+                            <p>Uma combinação especial para quem ama açaí.</p>
+                            <div class="product-bottom">
+                                <strong>R$ 25,00</strong>
+                                <button class="order-button" data-product="Açaí Especial">+</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="frutas">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1505252585461-04db1eb84625?auto=format&fit=crop&w=700&q=85"
+                                alt="Açaí com morango">
+                            <span class="product-tag">DELICIOSO</span>
+                        </div>
+                        <div class="product-info">
+                            <h3>Açaí com Morango</h3>
+                            <p>Açaí acompanhado de morangos e complementos.</p>
+                            <div class="product-bottom">
+                                <strong>R$ 22,00</strong>
+                                <button class="order-button" data-product="Açaí com Morango">+</button>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+
+                <p class="demo-notice">
+                    *Cardápio, preços e imagens ilustrativos para apresentação do projeto.
+                </p>
+            </div>
+        </section>
+
+        <section class="banner">
+            <div class="container banner-content">
+                <span class="eyebrow">SEU PRÓXIMO FAVORITO ESTÁ AQUI</span>
+                <h2>Bateu vontade de açaí?</h2>
+                <p>Escolha sua combinação e entre em contato para fazer seu pedido.</p>
+                <a href="https://wa.me/5551993096849" target="_blank" class="btn btn-light">
+                    Pedir pelo WhatsApp ↗
+                </a>
+            </div>
+        </section>
+
+        <section class="contact section" id="contato">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow purple">FALE COM A GENTE</span>
+                    <h2>Estamos por <span>aqui!</span></h2>
+                    <p>Entre em contato e consulte as opções disponíveis.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <span>📍</span>
+                        <h3>Onde estamos</h3>
+                        <p>Rua Dr. Mário Totta, 430<br>Tramandaí - RS</p>
+                    </div>
+
+                    <div class="contact-card">
+                        <span>📱</span>
+                        <h3>WhatsApp</h3>
+                        <p>(51) 99309-6849</p>
+                        <a href="https://wa.me/5551993096849" target="_blank">Conversar agora ↗</a>
+                    </div>
+
+                    <div class="contact-card">
+                        <span>💜</span>
+                        <h3>Açaí House</h3>
+                        <p>Seu momento especial começa aqui.</p>
+                    </div>
+                </div>
+
+                <div class="map-container">
+                    <iframe
+                        src="https://www.google.com/maps?q=Rua%20Dr.%20Mario%20Totta%2C%20430%2C%20Tramandai%2C%20RS&output=embed"
+                        loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Localização da Açaí House">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="#" class="logo footer-logo">
+                <span class="logo-icon">A</span>
+                <span>AÇAÍ <strong>HOUSE</strong></span>
+            </a>
+
+            <p>Um sabor especial para cada momento. 💜</p>
+            <span class="copyright">© <span id="year"></span> Açaí House. Projeto demonstrativo.</span>
+        </div>
+    </footer>
+
+    <a class="whatsapp-float" href="https://wa.me/5551993096849" target="_blank" aria-label="Falar pelo WhatsApp">
+        ☎
+    </a>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
